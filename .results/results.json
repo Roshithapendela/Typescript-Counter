@@ -1,0 +1,40 @@
+{
+  "test_case_results": [
+    {
+      "test_case_id": "TSCPT1WOE_TEST_1",
+      "evaluation_result": "CORRECT",
+      "title": "Page should initially consist of HTML main heading element with text content as \"Counter\"",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "TSCPT1WOE_TEST_2",
+      "evaluation_result": "CORRECT",
+      "title": "Page should consist of HTML paragraph element with text content as \"0\"",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "TSCPT1WOE_TEST_3",
+      "evaluation_result": "CORRECT",
+      "title": "Page should consist of HTML button element with text content as \"Increase\"",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "TSCPT1WOE_TEST_4",
+      "evaluation_result": "CORRECT",
+      "title": "Page should consist of HTML button element with text content as \"Decrease\"",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "TSCPT1WOE_TEST_5",
+      "evaluation_result": "CORRECT",
+      "title": "When the Increase button is clicked, then the count should be incremented by one",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "TSCPT1WOE_TEST_6",
+      "evaluation_result": "CORRECT",
+      "title": "When the Decrease button is clicked, then the count should be decremented by one",
+      "errorMessages": []
+    }
+  ]
+}
